@@ -23,7 +23,6 @@ A custom STM32N6-based AI vision module!
   <a href="#main-components">Main Components</a> •
   <a href="#communication-interfaces">Communication Interfaces</a> •
   <a href="#power-architecture">Power System</a> •
-  <a href="#bom">BOM</a> 
 </p>
 
 ## Key Features
@@ -95,11 +94,4 @@ A 15-pin 1mm pitch FPC connector (Omron XF3M) provides the camera sensor interfa
 ## Power Architecture
 
 Aero32 supports dual power inputs (USB-C and XT30 battery) with automatic source switching via the TPS2121 power mux.
-
-## BOM
-
-The full Bill of Materials is available in [`Aero32_BOM.csv`](./PCB/Aero32_BOM.csv), formatted for direct JLCPCB assembly upload.
-
-JLCPCB Quote
-<img width="3174" height="1922" alt="image" src="https://github.com/user-attachments/assets/1fe0bbe3-fb12-4405-9bad-bdb3e5c00252" />
 
